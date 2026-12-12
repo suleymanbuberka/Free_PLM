@@ -1,6 +1,6 @@
 # Free_PLM V1.0
 
-![FreeCAD](https://img.shields.io/badge/FreeCAD-0.21%20%7C%201.0%20%7C%201.1-blue)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-1.0%20%7C%201.1%20%7C%2026.3-blue)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB)
 ![Database](https://img.shields.io/badge/Database-SQLite3-003B57)
 ![License](https://img.shields.io/badge/License-MIT-green)
