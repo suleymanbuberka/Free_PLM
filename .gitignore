@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.plm_vault_v1.db
+.plm_lock.json
+.DS_Store
+Thumbs.db
