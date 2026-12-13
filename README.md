@@ -46,7 +46,7 @@ AS9100 ve kurumsal PLM metodolojisi temel alınarak tasarlanan sistem; proje pla
 
 1. Bu depoyu indirin veya klonlayın:
    ```bash
-   git clone https://github.com/KULLANICI_ADINIZ/Free_PLM.git
+   git clone https://github.com/suleymanbuberka/Free_PLM.git
    ```
 2. `PLM_Core` klasörünü ve `PLM_Baslat.FCMacro` dosyasını FreeCAD **Makro** dizinine kopyalayın.
    * *Windows varsayılan yolu:* `C:\Users\<KullanıcıAdı>\AppData\Roaming\FreeCAD\Macro\`
